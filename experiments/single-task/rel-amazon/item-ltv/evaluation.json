@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-07",
+  "sha256": "310992aad17dac639336f4ed7c307ef286e09e16c45e2daa15a25818b8db03d4",
+  "development_seconds": 5868.306,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-amazon",
+    "task": "item-ltv",
+    "seed": 0,
+    "selected": true,
+    "metric": "mae",
+    "test_score": 34.123606995861685,
+    "rank": 1,
+    "worker": "pi-eval-07",
+    "elapsedMs": 2714588
+  }
+}

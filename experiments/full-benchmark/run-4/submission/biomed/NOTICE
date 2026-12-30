@@ -1,0 +1,9 @@
+NeuML/pubmedbert-base-embeddings (Apache 2.0) from Hugging Face,
+revision b79526d6ef3645e0df4530322e266f24c829f5ef, original model.safetensors
+SHA256 929ddc16369bb4ff6f8e92a6ee9f5e0748f2bef33989b5617533dd50beebe4ef.
+The included weights have been converted to float16 and the unused pooler
+removed. Uses the provided vocabulary. See LICENSE.txt.
+
+Included files (SHA-256):
+5bff0ca80755fd343beb36b12bd192b19704d8398d3eb444360606e57717f56b  weights.safetensors
+79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d  vocab.txt

@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-11",
+  "sha256": "5fdc08ece10ad60f3fb9c79536c2b9c02b0eb3f2cec6ff33b262af37fe1e5016",
+  "development_seconds": 4400.02,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-avito",
+    "task": "user-clicks",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.6952262604148078,
+    "rank": 2,
+    "worker": "pi-eval-11",
+    "elapsedMs": 762024
+  }
+}

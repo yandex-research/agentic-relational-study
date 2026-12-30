@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-15",
+  "sha256": "6dcbc10c1ff376520f52deb1b6d1ae555b4c4a9d64e00471b0538c5e7e4220bc",
+  "development_seconds": 2870.085,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-event",
+    "task": "user-repeat",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.8280080213903742,
+    "rank": 1,
+    "worker": "pi-eval-15",
+    "elapsedMs": 9561
+  }
+}

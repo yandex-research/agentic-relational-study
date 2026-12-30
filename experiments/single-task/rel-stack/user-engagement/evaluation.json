@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-23",
+  "sha256": "6738c5f1e88125f8b08fb549638a0e9b0e4006108d1799b6e9f631f4392d35d1",
+  "development_seconds": 5403.286,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-stack",
+    "task": "user-engagement",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.9156314031800971,
+    "rank": 1,
+    "worker": "pi-eval-23",
+    "elapsedMs": 478612
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-06",
+  "sha256": "c5dab099973f122a887cc9d79f33664b198408215b4673d1652555459d2ae8c9",
+  "development_seconds": 5659.758,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-amazon",
+    "task": "item-churn",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.8419742010700237,
+    "rank": 1,
+    "worker": "pi-eval-06",
+    "elapsedMs": 4867191
+  }
+}

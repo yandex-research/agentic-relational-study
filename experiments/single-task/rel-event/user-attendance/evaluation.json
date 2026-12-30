@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-13",
+  "sha256": "c419d72c3d87b1f95b5d9678e2f93309ec3d4e839cc0d09d6e4e7fd420bc75fc",
+  "development_seconds": 3621.043,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-event",
+    "task": "user-attendance",
+    "seed": 0,
+    "selected": true,
+    "metric": "mae",
+    "test_score": 0.23646578140960164,
+    "rank": 3,
+    "worker": "pi-eval-13",
+    "elapsedMs": 9623
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "rel-amazon/item-churn": "AUROC",
+  "rel-amazon/item-ltv": "MAE",
+  "rel-amazon/user-churn": "AUROC",
+  "rel-amazon/user-ltv": "MAE",
+  "rel-avito/ad-ctr": "MAE",
+  "rel-avito/user-clicks": "AUROC",
+  "rel-avito/user-visits": "AUROC",
+  "rel-event/user-attendance": "MAE",
+  "rel-event/user-ignore": "AUROC",
+  "rel-event/user-repeat": "AUROC",
+  "rel-f1/driver-dnf": "AUROC",
+  "rel-f1/driver-position": "MAE",
+  "rel-f1/driver-top3": "AUROC",
+  "rel-hm/item-sales": "MAE",
+  "rel-hm/user-churn": "AUROC",
+  "rel-stack/post-votes": "MAE",
+  "rel-stack/user-badge": "AUROC",
+  "rel-stack/user-engagement": "AUROC",
+  "rel-trial/site-success": "MAE",
+  "rel-trial/study-adverse": "MAE",
+  "rel-trial/study-outcome": "AUROC"
+}

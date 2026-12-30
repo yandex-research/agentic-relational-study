@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-16",
+  "sha256": "cf9561728b9034239712aa0db69a2b05c9ce9da33643f4affa449bb02c8c6013",
+  "development_seconds": 2785.451,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-f1",
+    "task": "driver-dnf",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.8344410286439271,
+    "rank": 1,
+    "worker": "pi-eval-16",
+    "elapsedMs": 3652
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-17",
+  "sha256": "d267a4a3b00fcfbb77cd787bab685d6135f90d862840d60cb8c249bb2f816f55",
+  "development_seconds": 2221.388,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-f1",
+    "task": "driver-position",
+    "seed": 0,
+    "selected": true,
+    "metric": "mae",
+    "test_score": 2.957514855582764,
+    "rank": 1,
+    "worker": "pi-eval-17",
+    "elapsedMs": 2477
+  }
+}

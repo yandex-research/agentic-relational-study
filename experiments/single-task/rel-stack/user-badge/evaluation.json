@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-22",
+  "sha256": "4bf1529ce9b5133989cf3a768e677bdf877e81fd53ca4ca7fdad6ba8b3a0b06a",
+  "development_seconds": 4465.101,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-stack",
+    "task": "user-badge",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.9065710219869266,
+    "rank": 1,
+    "worker": "pi-eval-22",
+    "elapsedMs": 1072671
+  }
+}

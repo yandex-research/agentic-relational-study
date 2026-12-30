@@ -1,0 +1,11 @@
+# Python 3.12.12. Also uses g++ (11.4.0, C++17 with OpenMP).
+numpy==2.5.5
+polars==2.2.0
+polars-runtime-32==2.2.0
+scipy==1.18.1
+scikit-learn==1.6.1
+torch==2.10.0
+catboost==1.2.10
+xgboost==3.4.1
+pandas==2.3.3
+pyarrow==26.0.1

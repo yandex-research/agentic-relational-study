@@ -1,0 +1,10 @@
+{
+  "attemptsPerModel": 5,
+  "hoursPerAttempt": 8,
+  "hoursPerEvaluationRun": 8,
+  "evaluationSeed": 0,
+  "thinking": {"astra": "max"},
+  "models": {
+    "astra": ["openai", "gpt-6.3-astra"]
+  }
+}

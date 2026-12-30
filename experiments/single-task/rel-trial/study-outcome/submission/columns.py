@@ -1,0 +1,102 @@
+"""Frozen feature lists for the model ensemble. No query-time feature selection."""
+
+BRIEF = '''
+industry federal observational phase nophase phase2 phase3 phase4 age startyear enrollment arms arm2
+parallel single cross randomized mask investigator_masked has_dmc is_fda_regulated_drug
+is_fda_regulated_device share pp_Treatm pp_Preven pp_Diagno female minage maxage healthy nsponsors
+anyNIH ncondition nintervention sites n_country pr_us us pr_anon en_site en_age en_site_age en_arm
+en_tens len_acronym len_baseline_population len_official_title len_brief_summaries
+len_detailed_descriptions len_criteria i_diabetes i_heme i_heart i_ca i_solid i_neurodeg i_pain
+i_surg i_mort i_image t_placebo t_compare t_addin t_pilot t_safety t_ni t_single b_fas b_safety
+c_english brand ind3 vs_active surro measurable complex risk2 efficacious amenable src_nbefore
+src_nnearcond src_naftercond src_prop_us src_nresults src_cond_frac k_age_own k_age_all kmax_own
+kmax_postown km_fracown k_enrel_phase pharm_good pharm_hard indication_prior mechanistic_prior
+commercial_signal fast_enroll terminated restricted usa_size reporting_bias design_prior study_prior
+actual_fraction pr_distance2 pr_local_score pr_local_sec pr_local_cnt pr_related_score
+pr_related_fstrong pr_sd_sec pr_any_score pr_other_score pr_best_score new_match matched
+placebo_valid ph_prior onc_target hard_tumor academic_prior physiology distance_to_goal reach
+unselected masked_comparison composite uncertain protocol_prior gp_topic_soft gp_topic_secfrac
+gp_topic_strong gp_family_soft gp_family_logp gp_family_info gp_rich_y gp_rich_soft gp_rich_frac
+gp_rich_strong gp_rich_secfrac gp_rich_mult gp_rich_info pw_trial_power pw_trial_nratio pw_match
+pw_trial_0 pw_trial_2 pw_pair_power pw_molecule_0 pw_molecule_power
+'''.split()
+
+MID = '''
+industry federal observational phase nophase phase2 phase3 phase4 age startyear enrollment arms arm2
+parallel single cross randomized mask investigator_masked has_dmc is_fda_regulated_drug
+is_fda_regulated_device share pp_Treatm pp_Preven pp_Diagno female minage maxage healthy nsponsors
+anyNIH ncondition nintervention sites n_country pr_us us pr_anon en_site en_age en_site_age en_arm
+en_tens len_acronym len_baseline_population len_official_title len_brief_summaries
+len_detailed_descriptions len_criteria i_diabetes i_heme i_heart i_ca i_solid i_neurodeg i_pain
+i_surg i_mort i_image t_placebo t_compare t_addin t_pilot t_safety t_ni t_single b_fas b_safety
+c_english brand ind3 vs_active surro measurable complex risk2 efficacious amenable src_nbefore
+src_nnearcond src_naftercond src_prop_us src_nresults src_cond_frac k_age_own k_age_all kmax_own
+kmax_postown km_fracown k_enrel_phase pharm_good pharm_hard indication_prior mechanistic_prior
+commercial_signal fast_enroll terminated restricted usa_size reporting_bias design_prior study_prior
+actual_fraction pr_distance2 pr_local_score pr_local_sec pr_local_cnt pr_related_score
+pr_related_fstrong pr_sd_sec pr_any_score pr_other_score pr_best_score new_match matched
+placebo_valid ph_prior onc_target hard_tumor academic_prior physiology distance_to_goal reach
+unselected masked_comparison composite uncertain protocol_prior gp_topic_soft gp_topic_secfrac
+gp_topic_strong gp_family_soft gp_family_logp gp_family_info gp_rich_y gp_rich_soft gp_rich_frac
+gp_rich_strong gp_rich_secfrac gp_rich_mult gp_rich_info pw_trial_power pw_trial_nratio pw_match
+pw_trial_0 pw_trial_2 pw_pair_power pw_molecule_0 pw_molecule_power nonrandomized caregiver_masked
+outcomes_assessor_masked male pr_jp pr_eastasia pr_we en_arm_age en_arm_bal len_source
+len_brief_title criteria_numbers i_psor i_hiv i_bloodca i_mental i_addict i_obg i_exercise t_active
+t_combo t_severe t_mild t_multic t_efficacy t_whether t_mab t_innovative r_stop b_dose b_drop c_pain
+c_psych title_biol src_ncondition src_age src_enrel kmax_all kmax_close kmax_muchbigger
+kmass_sibling kmass_own k_enrel_all k_effrel_phase k_enrel_postown clinical_risk testable
+pharm_prior quality_prior d_hormone d_pharmaco power_proxy multiplicity under_target exact_n
+desc_duration within pr_local_fstrong pr_local_logp pr_any_sec pr_distance pr_best_sec
+pr_therapy_score pr_any_logp pr_spon_score pr_sd_score pr_related_y pr_any_cnt pr_sd_cnt pr_local_y
+mi_cns mi_blood potent matched_fraction protocol_lab unblinded repeated clinical_practice
+narrow_cohort twoactive
+'''.split()
+
+SLIM = '''
+industry federal other observational nophase phase1 phase12 phase2 phase23 phase3 phase4 phase age
+startyear exact_date enrollment arms arm2 parallel single cross randomized nonrandomized mask
+subject_masked investigator_masked caregiver_masked outcomes_assessor_masked has_dmc
+is_fda_regulated_drug is_fda_regulated_device share pp_Treatm pp_Preven pp_Suppor pp_Diagno male
+female minage maxage agerange healthy nsponsors anyNIH collab_INDUSTRY ncondition nintervention
+sites n_country n_facility_id pr_us pr_jp pr_eastasia pr_otherasia pr_lat pr_ee pr_we pr_se pr_anon
+us nonus en_site en_age en_site_age en_arm en_arm_age en_tens en_arm_bal en_arm_5 len_acronym
+len_source len_baseline_population len_brief_title len_official_title len_brief_summaries
+len_detailed_descriptions len_intervention_model_description len_criteria criteria_numbers
+i_diabetes i_t2dm i_weight i_lipid i_bp i_heme i_endo i_skin i_psor i_rh i_resp i_eye i_ibd i_hiv
+i_vaccine i_infection i_heart i_cvd i_organ i_ca i_adv i_solid i_bloodca i_neurodeg i_neuro i_mental
+i_addict i_pain i_surg i_obg i_acute i_mort i_behave i_service i_exercise i_objective i_image
+i_device i_mech i_pk i_subjective t_placebo t_sham t_compare t_active t_ni t_superior t_addin
+t_combo t_mono t_doserange t_continue t_severe t_mild t_pilot t_pivotal t_multic t_efficacy t_safety
+t_tol t_prevent t_whether t_single t_healthy t_japan t_mab t_nib t_innovative r_stop r_interim
+r_hypoth r_statistics r_results b_fas b_safety b_dose b_drop b_number c_english c_labs c_pain
+c_psych title_adjunct title_biol brand vs_active ind3 parallel2 cancer ca_adv immune surro metab
+measurable hard_neuro complex risk2 efficacious physiol subjective amenable src_prop_us src_nbefore
+src_nnearcond src_ncondition src_nresults src_naftercond src_nvalid src_en_pre src_age src_enrel
+src_nall src_rate src_prop_res_rnd src_prop_ana_rnd src_cond_frac src_success_phase k_age_all
+k_age_phase k_age_own kmax_own kmax_all kmax_close kmax_postown kmax_post3 kmax_muchbigger
+km_fracown kmass_sibling kmass_own k_enrel_all k_enrel_phase k_effrel_phase k_enrel_postown
+k_small_postown k_rnd_phase k_reg_all biolab on_target validated clinical_risk testable ease
+unproven pharm_good pharm_hard pharm_prior mechanistic_prior indication_prior indication_int
+quality_prior commercial_signal trial_prior shortfall disruption terminated us_source us_public
+restricted allages large_us mandatory after_final_rule usa_size acad_size reporting_bias
+eligible_range design_prior study_prior d_hormone d_medtest d_trialdrug d_pharmaco power_proxy
+multiplicity fast_enroll proposed actual_fraction under_target exact_n max_duration desc_duration
+nduration within pr_distance2 pr_local_score pr_local_sec pr_local_cnt pr_related_score
+pr_related_fstrong pr_sd_sec pr_any_score pr_other_score pr_best_score pr_local_fstrong
+pr_best_fstrong pr_local_logp pr_any_sec pr_ind_score pr_related_cnt pr_distance pr_best_sec
+pr_therapy_score pr_related_npr pr_related_ntest pr_any_nend pr_any_logp pr_spon_score pr_sd_score
+pr_elig_score pr_cond_score pr_therapy_fstrong pr_related_frac pr_related_y pr_any_cnt pr_sd_cnt
+pr_local_y pr_sponmed_score pr_sd_fstrong pr_sd_logp new_match matched placebo_valid ph_prior
+onc_target hard_tumor validated_target mi_cns mi_blood mi_precision mi_checkpoint mi_rare
+mi_metabolic mi_action mi_eye mi_inflammation potent recognized repositioned title_match
+matched_fraction pharm_specificity academic_prior physiology distance_to_goal reach unselected
+masked_comparison composite uncertain protocol_prior protocol_lab lab_screen mental_basic labtech
+mech workup pragmatic diseasegoal active_evidence unblinded repeated clinical_practice
+study_difficulty comparison narrow_cohort hospital_acute us_drug twoactive multi_evidence
+gp_topic_soft gp_topic_secfrac gp_topic_strong gp_family_soft gp_family_logp gp_family_info
+gp_rich_y gp_rich_soft gp_rich_frac gp_rich_strong gp_rich_secfrac gp_rich_mult gp_rich_info
+pw_trial_power pw_trial_nratio pw_match pw_trial_0 pw_trial_2 pw_pair_power pw_molecule_0
+pw_molecule_power
+'''.split()
+
+VIEWS = {'brief': BRIEF, 'mid': MID, 'slim': SLIM}

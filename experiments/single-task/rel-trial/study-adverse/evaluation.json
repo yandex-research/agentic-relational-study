@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-25",
+  "sha256": "f988d823167ce0586c96290c261270c6e96ab92b20c702fc9438999f544cafc1",
+  "development_seconds": 7830.029,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-trial",
+    "task": "study-adverse",
+    "seed": 0,
+    "selected": true,
+    "metric": "mae",
+    "test_score": 29.80019367333764,
+    "rank": 2,
+    "worker": "pi-eval-25",
+    "elapsedMs": 892268
+  }
+}

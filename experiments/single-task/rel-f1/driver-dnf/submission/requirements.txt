@@ -1,0 +1,9 @@
+# Python 3.12.12, Inference
+numpy==2.5.5
+pandas==2.3.3
+pyarrow==26.0.1
+scipy==1.18.1
+# Only for the optional validate.py
+scikit-learn==1.6.1
+# Only for validate.py --models
+catboost==1.2.10

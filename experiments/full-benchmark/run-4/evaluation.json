@@ -1,0 +1,247 @@
+{
+  "name": "pi-run-04",
+  "sha256": "06dc69e2638006ac499916be4d006d015ed4d9bba37c4c30f448e5dba1a9e2b8",
+  "development_seconds": 14372.305,
+  "summary": {
+    "worker": "pi-eval-04",
+    "rank": 1,
+    "elo": 2199.5,
+    "margin": 158.0,
+    "elapsedMs": 6810400
+  },
+  "board": {
+    "pi-run-04": 2199.5,
+    "tabpfn-rel-client-2026-12-01": 2041.5,
+    "relflow-2026-11-30": 1985.2,
+    "tabpfn-rel-client-2026-09-28": 1917.9,
+    "kurversc-2026-10-22": 1906.5,
+    "rdblearn-2026-12-04": 1895.2,
+    "tabpfn-rel-local-2026-09-28": 1884.0,
+    "relflow-2026-11-04": 1848.8,
+    "rt-j": 1844.5,
+    "tabpfn-rel-client-2026-08-15": 1793.1,
+    "rt-plurel": 1791.0,
+    "kurversc-2026-09-03": 1774.0,
+    "nori-rel": 1748.2,
+    "tabpfn-rel-local-2026-08-15": 1708.9,
+    "graphsage": 1656.6,
+    "relgt": 1564.1,
+    "relgnn-es": 1539.8,
+    "rdblearn-2026-08-15": 1535.7,
+    "lightgbm": 1367.6,
+    "constant-per-entity": 1282.7,
+    "constant-global": 1000.0
+  },
+  "tasks": [
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-amazon",
+      "task": "item-churn",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.8385111469755016
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-amazon",
+      "task": "item-ltv",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 38.885974090443376
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-amazon",
+      "task": "user-churn",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.7416025193502631
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-amazon",
+      "task": "user-ltv",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 13.582346680285232
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-avito",
+      "task": "ad-ctr",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 0.03135259335488134
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-avito",
+      "task": "user-clicks",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.6941776305253959
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-avito",
+      "task": "user-visits",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.6814203473955701
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-event",
+      "task": "user-attendance",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 0.24157303370786518
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-event",
+      "task": "user-ignore",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.8274072283052974
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-event",
+      "task": "user-repeat",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.7962566844919786
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-f1",
+      "task": "driver-dnf",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.8312106572976139
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-f1",
+      "task": "driver-position",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 3.224621071544383
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-f1",
+      "task": "driver-top3",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.9041988921404683
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-hm",
+      "task": "item-sales",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 0.02998456632959877
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-hm",
+      "task": "user-churn",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.7168671334052678
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-stack",
+      "task": "post-votes",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 0.0619441526882656
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-stack",
+      "task": "user-badge",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.899502349484899
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-stack",
+      "task": "user-engagement",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.9135122402896932
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-trial",
+      "task": "site-success",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 0.3844703365781394
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-trial",
+      "task": "study-adverse",
+      "seed": 0,
+      "selected": true,
+      "metric": "mae",
+      "test_score": 31.693996126533246
+    },
+    {
+      "model": "pi-run-04",
+      "kind": "system",
+      "dataset": "rel-trial",
+      "task": "study-outcome",
+      "seed": 0,
+      "selected": true,
+      "metric": "roc_auc",
+      "test_score": 0.7581756323175087
+    }
+  ]
+}

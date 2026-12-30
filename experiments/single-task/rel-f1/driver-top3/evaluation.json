@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-18",
+  "sha256": "c29edb573428f08b070f1b5e404fb2e2acd43e27ee0f5c19c83dd8e902d7bdb9",
+  "development_seconds": 2114.402,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-f1",
+    "task": "driver-top3",
+    "seed": 0,
+    "selected": true,
+    "metric": "roc_auc",
+    "test_score": 0.9441758988294314,
+    "rank": 1,
+    "worker": "pi-eval-18",
+    "elapsedMs": 2978
+  }
+}

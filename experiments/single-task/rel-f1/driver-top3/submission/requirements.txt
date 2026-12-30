@@ -1,0 +1,8 @@
+# Tested with Python 3.12.12. Runtime:
+numpy==2.5.5
+pandas==2.3.3
+pyarrow==26.0.1
+scipy==1.18.1
+# For validation and the optional baseline comparison only:
+scikit-learn==1.6.1
+catboost==1.2.10

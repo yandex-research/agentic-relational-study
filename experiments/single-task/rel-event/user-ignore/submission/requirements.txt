@@ -1,0 +1,8 @@
+# Python 3.12.12, supplied offline environment
+numpy==2.5.5
+pandas==2.3.3
+pyarrow==26.0.1
+duckdb==2.0.1
+scipy==1.18.1
+# Only needed to reproduce validation metrics:
+scikit-learn==1.6.1

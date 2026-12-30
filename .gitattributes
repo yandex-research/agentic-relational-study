@@ -1,0 +1,5 @@
+experiments/** -text
+prompts/** -text
+results/**/*.csv -text
+results/single-task/board.json -text
+environment/study.json -text

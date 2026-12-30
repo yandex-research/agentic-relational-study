@@ -1,0 +1,2 @@
+model,runs,first,rank,elo,margin,wins,rel-amazon,rel-avito,rel-event,rel-f1,rel-hm,rel-stack,rel-trial,development_seconds,evaluation_seconds
+astra,5,5,1,2240.44,196.66,13.4,1.45,3.0667,5.6667,1,1.1,1,4.4667,13295.0784,5242.154

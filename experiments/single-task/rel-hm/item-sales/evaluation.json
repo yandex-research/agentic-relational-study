@@ -1,0 +1,18 @@
+{
+  "name": "pi-run-19",
+  "sha256": "f0d2eaf0d0f21f34574b8416cb285caf9f9c3414649ee45796ae71dc7178b6b6",
+  "development_seconds": 5959.43,
+  "task": {
+    "model": "astra-single",
+    "kind": "system",
+    "dataset": "rel-hm",
+    "task": "item-sales",
+    "seed": 0,
+    "selected": true,
+    "metric": "mae",
+    "test_score": 0.02951675928779408,
+    "rank": 1,
+    "worker": "pi-eval-19",
+    "elapsedMs": 1985236
+  }
+}

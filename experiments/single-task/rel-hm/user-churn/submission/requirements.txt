@@ -1,0 +1,7 @@
+# Python 3.12.12. Also requires the system g++ with OpenMP (tested on g++ 11.4.0).
+numpy==2.5.5
+polars==2.2.0
+polars-runtime-32==2.2.0
+torch==2.10.0
+# Validation metric only
+scikit-learn==1.6.1

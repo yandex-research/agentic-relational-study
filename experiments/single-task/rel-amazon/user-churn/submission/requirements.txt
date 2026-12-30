@@ -1,0 +1,6 @@
+# Preinstalled, Python 3.12.12. Also uses g++ 11.4.0 with OpenMP (libgomp).
+numpy==2.5.5
+polars==2.2.0
+torch==2.10.0
+# Reporting AUROC in --validate mode only:
+scikit-learn==1.6.1

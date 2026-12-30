@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.ruff_cache/
+node_modules/
+/environment/traces/
+/experiments/full-benchmark/run-*/submission/pubmed/model.safetensors
+/experiments/full-benchmark/run-*/submission/biomed/weights.safetensors
